@@ -135,6 +135,6 @@ The project is based on analytical models and simulation. A hardware implementat
 ## Author
 
 **Aviel Parshan**  
-Electrical Engineering
+Electrical Engineer
 
 For permission requests, contact the author through the GitHub profile associated with this repository.
