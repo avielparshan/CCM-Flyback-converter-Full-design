@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference this project, please credit the author. Reuse still requires prior written permission."
+type: software
+title: "Flyback CCM Converter: Modeling and Dual-Loop Control"
+authors:
+  - family-names: "Parshan"
+    given-names: "Aviel"
+year: 2026
+date-released: 2026-07-10
+abstract: "Design, averaged and small-signal modeling, average current-mode control, and simulation of a 72-80 V to 480 V Flyback converter operating in CCM."
+keywords:
+  - Flyback converter
+  - power electronics
+  - average current-mode control
+  - small-signal modeling
+  - MATLAB
+  - PSIM
+

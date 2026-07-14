@@ -1,0 +1,23 @@
+# Windows-generated metadata
+desktop.ini
+Thumbs.db
+
+# macOS-generated metadata
+.DS_Store
+
+# MATLAB temporary and generated files
+*.asv
+*.autosave
+slprj/
+codegen/
+
+# Simulation temporary files
+*.bak
+*.tmp
+*.log
+
+# Microsoft Office temporary files
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
